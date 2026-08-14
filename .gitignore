@@ -1,0 +1,12 @@
+.env
+*.pem
+*.ppk
+*.key
+logs/
+windows/logs/
+windows/state/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/

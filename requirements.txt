@@ -1,0 +1,5 @@
+requests[socks]>=2.31
+python-dotenv>=1.0
+# Instale separadamente somente se o bot usar estes exemplos:
+# selenium>=4.0
+# undetected-chromedriver>=3.5

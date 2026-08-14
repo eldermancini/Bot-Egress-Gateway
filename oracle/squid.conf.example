@@ -1,0 +1,12 @@
+# Exemplo seguro: Squid alcançável apenas pela rede WireGuard, sem TLS interception.
+http_port 10.66.0.1:3128
+acl wireguard_clients src 10.66.0.0/24
+acl allowed_ports port 80 443
+http_access allow wireguard_clients allowed_ports
+http_access deny all
+
+# Não configure ssl_bump, cert_generate ou cache_peer público.
+access_log stdio:/var/log/squid/access.log common
+cache_log /var/log/squid/cache.log
+logfile_rotate 3
+cache deny all
